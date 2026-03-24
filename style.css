@@ -937,12 +937,17 @@ body {
 
 .footer-column ul li a {
     text-decoration: none;
-    color: #cccccc;
-    transition: 0.3s ease;
+    color: #eaeaea;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border-bottom: 1px dotted rgba(212, 175, 55, 0.5);
+    padding-bottom: 2px;
 }
 
 .footer-column ul li a:hover {
     color: #d4af37;
+    border-bottom: 1px solid #d4af37;
+    transform: translateX(4px);
 }
 
 .footer-bottom {
