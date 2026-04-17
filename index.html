@@ -582,7 +582,7 @@
         /* Dropdown toggle for mobile */
         document.querySelectorAll(".dropdown span").forEach(item => {
             item.addEventListener("click", function () {
-                if (window.innerWidth <= 768) {
+                if (window.innerWidth <= 1024) {
                     this.parentElement.classList.toggle("open");
                 }
             });

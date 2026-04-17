@@ -52,8 +52,8 @@ body {
     width: 100%;
 }
 
-/* Contact dropdown hidden on mobile */
-@media screen and (max-width: 767px) {
+/* Contact dropdown hidden on mobile and tablet */
+@media screen and (max-width: 1024px) {
     .menu .contact-dropdown {
         display: none !important;
     }
@@ -974,8 +974,145 @@ body {
 
 /* Large Tablets & Small Laptops */
 @media screen and (min-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .about {
+        padding: 80px 40px;
+        align-items: flex-start;
+    }
+
+    .about h1 {
+        font-size: 36px;
+        text-align: left;
+    }
+    
+    .about-content {
+        width: 80%;
+        font-size: 17px;
+    }
+
+    .container1,
+    .container2,
+    .container3 {
+        padding: 40px 20px;
+    }
+
+    .box,
+    .box2 {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        max-width: 95%;
+        margin: 0 auto;
+        padding: 30px;
+        gap: 30px;
+        text-align: left;
+    }
+
+    .box1, .box3 {
+        width: 35%;
+        margin-bottom: 0;
+    }
+
+    .box-text {
+        width: 65%;
+        text-align: left;
+    }
+
+    .raj-box,
+    .relief-box {
+        padding: 50px;
+        max-width: 95%;
+        margin: 60px auto;
+    }
+
+    .raj-columns, .relief-columns {
+        flex-direction: row;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .raj-left, .relief-left {
+        width: 45%;
+        margin-top: 0;
+    }
+
+    .raj-right, .relief-right {
+        width: 55%;
+        margin-top: 0;
+    }
+    
+    .raj-heading,
+    .relief-heading {
+        margin-bottom: 25px;
+        font-size: 28px;
+    }
+
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        overflow-x: visible;
+    }
+    
+    .product-card {
+        min-width: auto;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Specific optimization for iPad Mini, iPad Air, and Asus Zenbook Fold */
+@media screen and (min-width: 768px) and (max-width: 860px) {
+    .raj-box,
+    .relief-box {
+        padding: 30px 20px;
+    }
+
+    .raj-columns, .relief-columns {
+        gap: 20px;
+    }
+
+    .raj-left, .relief-left {
+        width: 50%;
+    }
+
+    .raj-right, .relief-right {
+        width: 50%;
+    }
+
+    .box,
+    .box2 {
+        padding: 25px 15px;
+        gap: 20px;
+    }
+    
+    .box1, .box3 {
+        width: 45%;
+    }
+    
+    .box-text {
+        width: 55%;
+    }
+}
+
+/* Laptops & Desktop */
+@media screen and (min-width: 1025px) {
     .navbar {
-        padding: 20px 40px;
+        padding: 25px 80px;
         background: rgba(0, 0, 0, 0);
         backdrop-filter: none;
         -webkit-backdrop-filter: none;
@@ -1060,66 +1197,6 @@ body {
         max-width: 90vw;
     }
 
-    .hero-content h1 {
-        font-size: 40px;
-    }
-
-    .hero-content p {
-        font-size: 18px;
-    }
-
-    .about {
-        padding: 80px 40px;
-        align-items: flex-start;
-    }
-
-    .about h1 {
-        font-size: 36px;
-        text-align: left;
-    }
-    
-    .about-content {
-        width: 80%;
-        font-size: 17px;
-    }
-
-    .raj-box,
-    .relief-box {
-        padding: 50px;
-    }
-    
-    .raj-heading,
-    .relief-heading {
-        margin-bottom: 25px;
-        font-size: 28px;
-    }
-
-    .products-grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 40px;
-        overflow-x: visible;
-    }
-    
-    .product-card {
-        min-width: auto;
-    }
-
-    .why-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .footer-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Laptops & Desktop */
-@media screen and (min-width: 1024px) {
-    .navbar {
-        padding: 25px 80px;
-    }
-
     .hero-content {
         width: 80%;
         top: 50%;
@@ -1166,6 +1243,8 @@ body {
     
     .box,
     .box2 {
+        max-width: none;
+        margin: 0;
         width: 50vw;
         height: 55vh;
         flex-direction: row;
@@ -1192,6 +1271,7 @@ body {
 
     .raj-box,
     .relief-box {
+        max-width: none;
         width: 100%;
         padding: 80px;
         flex-direction: column;
@@ -1268,5 +1348,36 @@ body {
 
     .footer-container {
         grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Explicit Fix for Nest Hub Max Owner Cards */
+@media screen and (min-width: 1280px) and (max-width: 1280px) {
+    .container1,
+    .container2,
+    .container3 {
+        padding: 40px 20px;
+        justify-content: center;
+        height: auto;
+    }
+
+    .box,
+    .box2 {
+        width: 95%;
+        max-width: 1200px;
+        height: auto;
+        padding: 40px;
+        margin: 0 auto;
+    }
+
+    .box1, .box3 {
+        width: 30%;
+        height: auto;
+        margin-bottom: 0;
+    }
+
+    .box-text {
+        width: 70%;
+        padding-left: 30px;
     }
 }
