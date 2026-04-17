@@ -52,9 +52,11 @@ body {
     width: 100%;
 }
 
-/* Contact dropdown visible on all screens */
-.contact-dropdown {
-    display: flex;
+/* Contact dropdown hidden on mobile */
+@media screen and (max-width: 767px) {
+    .menu .contact-dropdown {
+        display: none !important;
+    }
 }
 
 /* Show mobile contact button */
