@@ -151,7 +151,7 @@ body {
 
 .menu a:hover,
 .menu span:hover,
-.menu .dropdown:hover > span {
+.menu .dropdown:hover>span {
     color: #d4af37;
     text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
 }
@@ -236,6 +236,7 @@ body {
 .mobile-dropdown {
     margin-right: 12px;
 }
+
 .mobile-dropdown .mobile-contact-btn {
     margin-right: 0;
     cursor: pointer;
@@ -248,6 +249,7 @@ body {
     font-weight: 600;
     white-space: nowrap;
 }
+
 .mobile-dropdown .dropdown-content {
     position: absolute;
     top: calc(100% + 20px);
@@ -453,7 +455,8 @@ body {
     transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
 }
 
-.box:hover, .box2:hover {
+.box:hover,
+.box2:hover {
     transform: translateY(-5px);
     box-shadow: 0 25px 50px rgba(212, 175, 55, 0.1);
     border-color: rgba(212, 175, 55, 0.25);
@@ -539,7 +542,8 @@ body {
     border-color: rgba(212, 175, 55, 0.25);
 }
 
-.raj-columns, .relief-columns {
+.raj-columns,
+.relief-columns {
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -790,11 +794,14 @@ body {
     gap: 20px;
     scroll-snap-type: x mandatory;
     padding-bottom: 10px;
-    -ms-overflow-style: none; /* IE and Edge */
-    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
     max-width: 100%;
     box-sizing: border-box;
 }
+
 .products-grid::-webkit-scrollbar {
     display: none;
 }
@@ -992,7 +999,7 @@ body {
         font-size: 36px;
         text-align: left;
     }
-    
+
     .about-content {
         width: 80%;
         font-size: 17px;
@@ -1016,7 +1023,8 @@ body {
         text-align: left;
     }
 
-    .box1, .box3 {
+    .box1,
+    .box3 {
         width: 35%;
         margin-bottom: 0;
     }
@@ -1033,22 +1041,25 @@ body {
         margin: 60px auto;
     }
 
-    .raj-columns, .relief-columns {
+    .raj-columns,
+    .relief-columns {
         flex-direction: row;
         gap: 40px;
         align-items: center;
     }
 
-    .raj-left, .relief-left {
+    .raj-left,
+    .relief-left {
         width: 45%;
         margin-top: 0;
     }
 
-    .raj-right, .relief-right {
+    .raj-right,
+    .relief-right {
         width: 55%;
         margin-top: 0;
     }
-    
+
     .raj-heading,
     .relief-heading {
         margin-bottom: 25px;
@@ -1061,7 +1072,7 @@ body {
         gap: 40px;
         overflow-x: visible;
     }
-    
+
     .product-card {
         min-width: auto;
     }
@@ -1077,20 +1088,24 @@ body {
 
 /* Specific optimization for iPad Mini, iPad Air, and Asus Zenbook Fold */
 @media screen and (min-width: 768px) and (max-width: 860px) {
+
     .raj-box,
     .relief-box {
         padding: 30px 20px;
     }
 
-    .raj-columns, .relief-columns {
+    .raj-columns,
+    .relief-columns {
         gap: 20px;
     }
 
-    .raj-left, .relief-left {
+    .raj-left,
+    .relief-left {
         width: 50%;
     }
 
-    .raj-right, .relief-right {
+    .raj-right,
+    .relief-right {
         width: 50%;
     }
 
@@ -1099,11 +1114,12 @@ body {
         padding: 25px 15px;
         gap: 20px;
     }
-    
-    .box1, .box3 {
+
+    .box1,
+    .box3 {
         width: 45%;
     }
-    
+
     .box-text {
         width: 55%;
     }
@@ -1116,7 +1132,8 @@ body {
         background: rgba(0, 0, 0, 0);
         backdrop-filter: none;
         -webkit-backdrop-filter: none;
-        border-bottom: 1px solid rgba(212, 175, 55, 0); /* invisible border initially */
+        border-bottom: 1px solid rgba(212, 175, 55, 0);
+        /* invisible border initially */
     }
 
     .navbar.scrolled {
@@ -1134,15 +1151,15 @@ body {
     .hamburger {
         display: none;
     }
-    
+
     .mobile-contact-btn {
         display: none;
     }
-    
+
     .contact-dropdown {
         display: flex;
     }
-    
+
     .menu {
         position: static;
         flex-direction: row;
@@ -1157,12 +1174,12 @@ body {
         align-items: center;
         transform: none;
     }
-    
+
     .menu a,
     .menu span {
         width: auto;
     }
-    
+
     .dropdown-content {
         position: absolute;
         top: calc(100% + 15px);
@@ -1213,7 +1230,7 @@ body {
     .about {
         padding: 80px 0;
     }
-    
+
     .about h1 {
         font-size: 42px;
         margin-left: 90px;
@@ -1234,13 +1251,13 @@ body {
         justify-content: flex-start;
         padding-left: 30px;
     }
-    
+
     .container2 {
         height: 60vh;
         justify-content: flex-end;
         padding-right: 30px;
     }
-    
+
     .box,
     .box2 {
         max-width: none;
@@ -1278,16 +1295,18 @@ body {
         gap: 30px;
     }
 
-    .raj-columns, .relief-columns {
+    .raj-columns,
+    .relief-columns {
         flex-direction: row;
         gap: 60px;
+        align-items: flex-start;
     }
-    
+
     .raj-left {
         width: 50%;
         margin-top: 0;
     }
-    
+
     .raj-right {
         width: 50%;
         margin-top: 0;
@@ -1297,7 +1316,8 @@ body {
     .relief-text {
         font-size: 18px;
         padding-top: 0;
-        margin-top: -6px; /* tiny micro-adjustment for exact line-height match with image top edge */
+        margin-top: -6px;
+        /* tiny micro-adjustment for exact line-height match with image top edge */
     }
 
     .address {
@@ -1307,7 +1327,7 @@ body {
     .relief-left {
         width: 50%;
     }
-    
+
     .relief-right {
         width: 50%;
     }
@@ -1324,7 +1344,7 @@ body {
     .products-grid {
         grid-template-columns: repeat(3, 1fr);
     }
-    
+
     .product-card img {
         height: 220px;
     }
@@ -1353,6 +1373,7 @@ body {
 
 /* Explicit Fix for Nest Hub Max Owner Cards */
 @media screen and (min-width: 1280px) and (max-width: 1280px) {
+
     .container1,
     .container2,
     .container3 {
@@ -1370,7 +1391,8 @@ body {
         margin: 0 auto;
     }
 
-    .box1, .box3 {
+    .box1,
+    .box3 {
         width: 30%;
         height: auto;
         margin-bottom: 0;
