@@ -11,9 +11,7 @@ html {
 }
 
 body {
-    background-color: #050505;
-    background-image: radial-gradient(circle at 50% -20%, #1a1a24, #050505 80%);
-    background-attachment: fixed;
+    background-color: black;
     max-width: 100vw;
     overflow-x: hidden;
     margin: 0;
@@ -121,7 +119,7 @@ body {
     right: 0;
     width: 75%;
     height: 100vh;
-    background: rgba(10, 10, 15, 0.92);
+    background: #111318;
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-left: 1px solid rgba(212, 175, 55, 0.1);
@@ -153,7 +151,6 @@ body {
 .menu span:hover,
 .menu .dropdown:hover>span {
     color: #d4af37;
-    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
 }
 
 
@@ -255,7 +252,7 @@ body {
     top: calc(100% + 20px);
     right: -10px;
     left: auto;
-    background: #161922;
+    background: #111318;
     border-radius: 16px;
     padding: 25px;
     min-width: 320px;
@@ -424,26 +421,26 @@ body {
     overflow: hidden;
 }
 
-.container1 {
-    background-color: transparent;
-}
-
-.container2 {
-    background-color: transparent;
-}
-
+.container1,
+.container2,
 .container3 {
-    background-color: transparent;
+    background-color: #0f1116;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 20px 20px;
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.95), inset 0 0 30px rgba(0, 0, 0, 0.8);
+    position: relative;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
 }
 
 .box,
 .box2 {
     width: 100%;
     max-width: 100vw;
-    background: linear-gradient(135deg, rgba(28, 31, 41, 0.8), rgba(20, 22, 28, 0.4));
+    background: linear-gradient(145deg, #1f222e, #14161f);
     border: 1px solid rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 30px;
     display: flex;
     flex-direction: column;
@@ -451,15 +448,17 @@ body {
     color: #ffffff;
     padding: 30px 20px;
     box-sizing: border-box;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), inset 0 2px 10px rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.5s ease, border-color 0.5s ease;
 }
 
 .box:hover,
 .box2:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 25px 50px rgba(212, 175, 55, 0.1);
-    border-color: rgba(212, 175, 55, 0.25);
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.15);
+    border-color: rgba(212, 175, 55, 0.4);
 }
 
 .box1,
@@ -522,10 +521,7 @@ body {
     margin: 60px auto;
     padding: 35px 20px;
     border-radius: 30px;
-    background: linear-gradient(135deg, rgba(28, 31, 41, 0.8), rgba(20, 22, 28, 0.4));
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: linear-gradient(135deg, #1c1f29, #252836);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -537,7 +533,7 @@ body {
 }
 
 .raj-box:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
     box-shadow: 0 25px 50px rgba(212, 175, 55, 0.1);
     border-color: rgba(212, 175, 55, 0.25);
 }
@@ -638,7 +634,7 @@ body {
 }
 
 .address:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
 }
 
 .address h3 {
@@ -693,10 +689,7 @@ body {
     margin: 60px auto;
     padding: 35px 20px;
     border-radius: 30px;
-    background: linear-gradient(135deg, rgba(28, 31, 41, 0.8), rgba(20, 22, 28, 0.4));
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: linear-gradient(135deg, #1c1f29, #252836);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -708,7 +701,7 @@ body {
 }
 
 .relief-box:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
     box-shadow: 0 25px 50px rgba(212, 175, 55, 0.1);
     border-color: rgba(212, 175, 55, 0.25);
 }
@@ -807,10 +800,7 @@ body {
 }
 
 .product-card {
-    background: linear-gradient(135deg, rgba(28, 31, 41, 0.9), rgba(20, 22, 28, 0.6));
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: #161922;
     border-radius: 20px;
     overflow: hidden;
     transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
@@ -879,10 +869,7 @@ body {
 }
 
 .why-card {
-    background: linear-gradient(135deg, rgba(28, 31, 41, 0.9), rgba(20, 22, 28, 0.6));
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: #161922;
     padding: 25px;
     border-radius: 18px;
     color: #ffffff;
@@ -893,7 +880,7 @@ body {
 }
 
 .why-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-15px);
     box-shadow: 0 20px 45px rgba(212, 175, 55, 0.15);
     border-color: rgba(212, 175, 55, 0.3);
 }
@@ -1184,7 +1171,7 @@ body {
         position: absolute;
         top: calc(100% + 15px);
         left: 0;
-        background: #161922;
+        background: #111318;
         border-radius: 12px;
         padding: 12px 0;
         min-width: 230px;
