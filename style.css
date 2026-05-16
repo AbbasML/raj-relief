@@ -89,9 +89,11 @@ body {
 }
 
 .nav-left img {
-    height: 80px;
-    margin: -15px 0;
+    height: 120px;
+    margin: -35px 0;
     width: auto;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6));
+    transition: all 0.4s ease;
 }
 
 .bg-video {
@@ -1138,8 +1140,8 @@ body {
     }
 
     .nav-left img {
-        height: 90px;
-        margin: -20px 0;
+        height: 140px;
+        margin: -45px 0;
     }
 
     .hamburger {
