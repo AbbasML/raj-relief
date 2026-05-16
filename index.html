@@ -103,6 +103,7 @@
                 <div class="dropdown mobile-dropdown">
                     <span class="mobile-contact-btn">Contact Us ▾</span>
                     <div class="dropdown-content contact-box mobile-contact-box">
+                        <div class="close-mobile-contact" style="text-align: right; margin-bottom: 5px; cursor: pointer; color: #d4af37; font-size: 20px;"><i class="fas fa-times"></i></div>
                         <div class="contact-group">
                             <strong>Raj Trading</strong>
 
@@ -580,12 +581,56 @@
 
         /* Dropdown toggle for mobile */
         document.querySelectorAll(".dropdown span").forEach(item => {
-            item.addEventListener("click", function () {
+            item.addEventListener("click", function (e) {
                 if (window.innerWidth <= 1024) {
+                    e.stopPropagation();
+                    
+                    // Close other dropdowns
+                    document.querySelectorAll(".dropdown.open").forEach(dropdown => {
+                        if (dropdown !== this.parentElement) {
+                            dropdown.classList.remove("open");
+                        }
+                    });
+
                     this.parentElement.classList.toggle("open");
                 }
             });
         });
+
+        /* Close dropdowns and hamburger menu when clicking outside */
+        document.addEventListener("click", function (e) {
+            if (window.innerWidth <= 1024) {
+                // Close hamburger menu
+                if (menu.classList.contains("active") && !menu.contains(e.target) && !hamburger.contains(e.target)) {
+                    menu.classList.remove("active");
+                }
+                
+                // Close dropdowns
+                document.querySelectorAll(".dropdown.open").forEach(dropdown => {
+                    if (!dropdown.contains(e.target)) {
+                        dropdown.classList.remove("open");
+                    }
+                });
+            }
+        });
+
+        /* Close hamburger menu on link click */
+        document.querySelectorAll(".menu a").forEach(link => {
+            link.addEventListener("click", () => {
+                if (window.innerWidth <= 1024) {
+                    menu.classList.remove("active");
+                }
+            });
+        });
+
+        /* Close button for mobile contact box */
+        const closeMobileContact = document.querySelector(".close-mobile-contact");
+        if (closeMobileContact) {
+            closeMobileContact.addEventListener("click", function(e) {
+                e.stopPropagation();
+                this.closest(".dropdown").classList.remove("open");
+            });
+        }
 
         const reveals = document.querySelectorAll('.reveal-left, .reveal-right');
 
